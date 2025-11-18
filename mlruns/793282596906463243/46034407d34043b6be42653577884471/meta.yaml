@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/793282596906463243/46034407d34043b6be42653577884471/artifacts
+end_time: 1763430484560
+entry_point_name: ''
+experiment_id: '793282596906463243'
+lifecycle_stage: active
+run_id: 46034407d34043b6be42653577884471
+run_name: wistful-squirrel-344
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763430447318
+status: 3
+tags: []
+user_id: abulh

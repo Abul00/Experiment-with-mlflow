@@ -1,0 +1,8 @@
+artifact_location: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/886436621582082842
+creation_time: 1763405532269
+experiment_id: '886436621582082842'
+last_update_time: 1763430094217
+lifecycle_stage: deleted
+name: mlops-Exp1
+tags:
+  mlflow.experimentKind: custom_model_development

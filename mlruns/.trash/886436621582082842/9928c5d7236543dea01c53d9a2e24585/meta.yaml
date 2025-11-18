@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/886436621582082842/9928c5d7236543dea01c53d9a2e24585/artifacts
+deleted_time: 1763430094217
+end_time: 1763405739943
+entry_point_name: ''
+experiment_id: '886436621582082842'
+lifecycle_stage: deleted
+run_id: 9928c5d7236543dea01c53d9a2e24585
+run_name: adorable-sloth-427
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763405718260
+status: 3
+tags: []
+user_id: abulh

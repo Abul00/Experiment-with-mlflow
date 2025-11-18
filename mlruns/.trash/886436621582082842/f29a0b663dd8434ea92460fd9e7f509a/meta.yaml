@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/886436621582082842/f29a0b663dd8434ea92460fd9e7f509a/artifacts
+deleted_time: 1763430094217
+end_time: 1763430048783
+entry_point_name: ''
+experiment_id: '886436621582082842'
+lifecycle_stage: deleted
+run_id: f29a0b663dd8434ea92460fd9e7f509a
+run_name: aged-crane-24
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763429972841
+status: 3
+tags: []
+user_id: abulh

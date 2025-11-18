@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/755349639367775859/models/m-1a61ec4d3bd04a1bab20a96dc3d90266/artifacts
+creation_timestamp: 1763435939040
+experiment_id: '755349639367775859'
+last_updated_timestamp: 1763435951058
+model_id: m-1a61ec4d3bd04a1bab20a96dc3d90266
+model_type: null
+name: model
+source_run_id: 91f9111d31484f9888664060749845a6
+status: 2
+status_message: null

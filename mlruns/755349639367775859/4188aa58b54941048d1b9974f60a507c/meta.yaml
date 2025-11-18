@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/755349639367775859/4188aa58b54941048d1b9974f60a507c/artifacts
+end_time: 1763435778423
+entry_point_name: ''
+experiment_id: '755349639367775859'
+lifecycle_stage: active
+run_id: 4188aa58b54941048d1b9974f60a507c
+run_name: illustrious-gull-153
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763435724473
+status: 3
+tags: []
+user_id: abulh

@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/741438342956662831/66c8289962634775b4e8a99d5deb0b24/artifacts
+deleted_time: 1763396370883
+end_time: 1763396026523
+entry_point_name: ''
+experiment_id: '741438342956662831'
+lifecycle_stage: deleted
+run_id: 66c8289962634775b4e8a99d5deb0b24
+run_name: calm-kite-998
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763395965664
+status: 3
+tags: []
+user_id: abulh

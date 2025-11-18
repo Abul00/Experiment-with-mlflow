@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/793282596906463243/1f672bedf13d4ba49480eb9a07029174/artifacts
+end_time: 1763430624187
+entry_point_name: ''
+experiment_id: '793282596906463243'
+lifecycle_stage: active
+run_id: 1f672bedf13d4ba49480eb9a07029174
+run_name: intrigued-crow-703
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763430613116
+status: 3
+tags: []
+user_id: abulh

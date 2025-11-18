@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/886436621582082842/51084215603a402b993857f580c0505f/artifacts
+deleted_time: 1763430094217
+end_time: 1763405536388
+entry_point_name: ''
+experiment_id: '886436621582082842'
+lifecycle_stage: deleted
+run_id: 51084215603a402b993857f580c0505f
+run_name: respected-skink-699
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763405532632
+status: 4
+tags: []
+user_id: abulh

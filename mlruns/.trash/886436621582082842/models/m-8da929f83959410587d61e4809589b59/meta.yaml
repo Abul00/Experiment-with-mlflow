@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/886436621582082842/models/m-8da929f83959410587d61e4809589b59/artifacts
+creation_timestamp: 1763405718645
+experiment_id: '886436621582082842'
+last_updated_timestamp: 1763405739920
+model_id: m-8da929f83959410587d61e4809589b59
+model_type: null
+name: Random-Forest-Model
+source_run_id: 9928c5d7236543dea01c53d9a2e24585
+status: 2
+status_message: null

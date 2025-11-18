@@ -1,0 +1,8 @@
+artifact_location: mlflow-artifacts:/741438342956662831
+creation_time: 1763395964257
+experiment_id: '741438342956662831'
+last_update_time: 1763396370883
+lifecycle_stage: deleted
+name: YT-MLOPS-Exp1
+tags:
+  mlflow.experimentKind: custom_model_development

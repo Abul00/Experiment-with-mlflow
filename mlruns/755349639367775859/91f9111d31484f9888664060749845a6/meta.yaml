@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/abulh/Desktop/mlops/Experiment-with-mlflow/mlruns/755349639367775859/91f9111d31484f9888664060749845a6/artifacts
+end_time: 1763435954750
+entry_point_name: ''
+experiment_id: '755349639367775859'
+lifecycle_stage: active
+run_id: 91f9111d31484f9888664060749845a6
+run_name: worried-fawn-957
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763435938951
+status: 3
+tags: []
+user_id: abulh
